@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If this software is used in academic work, please cite the associated manuscript."
+title: "Microgrid EMS Simulation (PLC/SCADA-Compatible Rule-Based Scheme)"
+authors:
+  - family-names: "Erkalkan"
+    given-names: "Ercan"
+    affiliation: "Marmara University, Vocational School of Technical Sciences, Department of Electronics and Automation"
+keywords:
+  - microgrid
+  - battery energy storage
+  - rule-based control
+  - PLC
+  - SCADA
+  - ramp-rate limiting
+  - rainflow counting
+references:
+  - type: article
+    title: "A PLC/SCADA-compatible rule-based operating scheme for microgrids to reduce battery stress"
+    authors:
+      - family-names: "Erkalkan"
+        given-names: "Ercan"
+    journal: "Turkish Journal of Electrical Engineering & Computer Sciences"
+    doi: "TBD"
